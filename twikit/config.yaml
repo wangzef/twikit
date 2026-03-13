@@ -1,0 +1,12 @@
+# 基础配置
+gemini_api_key: "AIzaSyBGFv5Lfmeo5jbS3LuH3aglStTt1o5hAO0"
+feishu_webhook_url: "https://open.feishu.cn/open-apis/bot/v2/hook/b7b91337-160c-46cd-92b5-8114dccbcc9c"
+
+# 监控名单
+target_users:
+  - "Be4oreU"
+  - "Wangxianseng001"
+
+# 运行参数
+scan_interval_min: 25
+scan_interval_max: 35
